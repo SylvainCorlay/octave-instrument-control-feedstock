@@ -1,6 +1,6 @@
 context:
   name: instrument-control
-  version: "0.10.0"
+  version: "0.10.1"
 
 package:
   name: octave-${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/gnu-octave/instrument-control/releases/download/release-${{ version }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 04715ef60e9f0cad86a82ebe7a623d198a6d2071c0e67d9d921935b1d1f9e854
+  sha256: 319af4a7c4070a759db025c97c5f568f2c70832072fcb11f76826c837ebfdcb7
   target_directory: ${{ name }}
 
 build:
